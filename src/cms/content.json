@@ -1,0 +1,87 @@
+{
+  "site": {
+    "logo": { "src": "/assets/academy-Logo-200x185.webp", "alt": "academy-basketball-logo" },
+    "nav": [
+      { "label": "Home", "href": "/" },
+      { "label": "Contact", "href": "/contact" }
+    ],
+    "phone": { "label": "07 4642 1834", "href": "tel:0746421834" },
+    "footer": {
+      "name": "Academy Basketball Inc",
+      "email": "info@academybasketball.com.au",
+      "emailHref": "mailto:info@academybasketball.com.au",
+      "designedBy": "Designed by",
+      "designer": { "label": "Working Websites", "href": "https://www.workingwebsites.net.au" },
+      "poweredBy": "Powered by",
+      "platform": { "label": "WebWave", "href": "https://webwave.com.au" }
+    }
+  },
+  "pageContent": {
+    "/": {
+      "seo": {
+        "title": "Basketball Club Toowoomba | Academy Basketball Highfields",
+        "description": "Academy Basketball Club operates  junior and senior basketball games and activities in Toowoomba and Highfields. Call 07 4642 1834.",
+        "canonical": "https://www.academybasketball.com.au/"
+      },
+      "hero": {
+        "title": "Academy Basketball Highfields",
+        "image": { "src": "/assets/basketball_whistle_mesh_sports_97242_1920x1080-Optimised.webp", "alt": "basketball-club-toowoomba" }
+      },
+      "intro": "Academy Basketball Inc is a not for profit amateur basketball club that provides basketball activities and competitions for junior players in Highfields.",
+      "programmes": [
+        {
+          "title": "Junior Hoops",
+          "blocks": [
+            { "lines": ["Children 5 to 12 years who wish to attend weekly development sessions to learn the skills and rules of the game in a fun, friendly environment.Registration is free and renewable each calendar year."] },
+            { "label": "Registration", "lines": ["Free"] },
+            { "label": "Saturday Sessions", "lines": ["Ages 5- 12 years", "9:00am -10:00am"] },
+            { "lines": ["$5.00 per session just roll up, no joining fee, however registration is required for insurance purposes."] },
+            { "label": "Venue", "lines": ["Highfields Fitness & Recreation Centre", "Community Court, Highfields 4352"] }
+          ]
+        },
+        {
+          "title": "Junior Basketball",
+          "blocks": [
+            { "label": "Saturday Fixtures", "lines": [] },
+            { "lines": ["Ages: 11 years +", "9:30am - 10am Training", "10am -11am Game"] },
+            { "label": "Registration", "lines": ["Free"] },
+            { "label": "Game Fees", "lines": ["$10.00"] },
+            { "lines": ["Walk-ins welcome"] },
+            { "label": "Venue", "lines": ["Highfields Fitness & Recreation Centre", "Community Court, Highfields 4352"] }
+          ]
+        }
+      ],
+      "volunteers": {
+        "title": "Volunteers",
+        "subtitle": "Junior Basketball",
+        "textBefore": "Volunteer coaches, Referee's, Score Operators and general helpers are always welcome. A ",
+        "link": { "label": "Blue Card", "href": "https://www.bluecard.qld.gov.au/volunteers/index.html" },
+        "textAfter": " is required for persons 18 years and over who volunteer to work with children.",
+        "registrationLabel": "Registration",
+        "registration": "Free"
+      }
+    },
+    "/contact": {
+      "seo": {
+        "title": "Basketball Club Toowoomba and Highfields | Academy Basketball",
+        "description": "Contact Academy Basketball in Toowoomba and Highfields for information on Junior and senior basktball games and activities. Call 07 4642 1834",
+        "canonical": "https://www.academybasketball.com.au/contact"
+      },
+      "title": "Contact Academy Basketball",
+      "committee": {
+        "title": "Management Committee",
+        "members": [
+          { "role": "President", "lines": ["To Be Advised"] },
+          { "role": "Secretary", "lines": ["To Be Advised"] },
+          { "role": "Treasurer", "lines": ["Rob Finlayson", "Ph: 0418 197 596"] }
+        ]
+      },
+      "form": {
+        "nameLabel": "Name*",
+        "emailLabel": "Email*",
+        "enquiryLabel": "Enquiry*",
+        "submitLabel": "Send"
+      }
+    }
+  }
+}

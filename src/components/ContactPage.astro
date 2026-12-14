@@ -1,0 +1,40 @@
+---
+const { site, page } = Astro.props;
+---
+<section class="banner">
+  <h1>{page.title}</h1>
+</section>
+
+<div class="contact">
+  <div class="contact-phone">
+    <section class="phone-row">
+      <a class="button" href={site.phone.href}>{site.phone.label}</a>
+    </section>
+  </div>
+  <div class="wrap contact-columns">
+    <section class="card committee">
+      <h2>{page.committee.title}</h2>
+      {page.committee.members.map((member) => (
+        <p>
+          <strong>{member.role}</strong>
+          {member.lines.map((line) => <span class="line">{line}</span>)}
+        </p>
+      ))}
+    </section>
+    <div class="enquiry-col">
+      <section class="card enquiry">
+        <form action="#" method="post">
+          <label for="enquiry-name">{page.form.nameLabel}</label>
+          <input id="enquiry-name" name="name" type="text" autocomplete="name" required />
+          <label for="enquiry-email">{page.form.emailLabel}</label>
+          <input id="enquiry-email" name="email" type="email" autocomplete="email" required />
+          <label for="enquiry-message">{page.form.enquiryLabel}</label>
+          <textarea id="enquiry-message" name="enquiry" required></textarea>
+          <div class="submit-row">
+            <button type="submit">{page.form.submitLabel}</button>
+          </div>
+        </form>
+      </section>
+    </div>
+  </div>
+</div>

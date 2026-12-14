@@ -1,0 +1,43 @@
+---
+const { site, page } = Astro.props;
+---
+<section class="hero">
+  <img class="hero-image" src={page.hero.image.src} alt={page.hero.image.alt} width="1920" height="1080" />
+  <div class="hero-band">
+    <h1>{page.hero.title}</h1>
+  </div>
+  <div class="phone-row hero-phone">
+    <a class="button" href={site.phone.href}>{site.phone.label}</a>
+  </div>
+</section>
+
+<div class="intro">
+  <section class="wrap intro-box">
+    <h2>{page.intro}</h2>
+  </section>
+</div>
+
+<div class="programmes">
+  <div class="wrap cards">
+    {page.programmes.map((programme) => (
+      <section class="card programme">
+        <h2>{programme.title}</h2>
+        {programme.blocks.map((block) => (
+          <p>
+            {block.label && <strong>{block.label}</strong>}
+            {block.lines.map((line) => <span class="line">{line}</span>)}
+          </p>
+        ))}
+      </section>
+    ))}
+  </div>
+</div>
+
+<div class="volunteers">
+  <section class="wrap volunteers-inner">
+    <h2>{page.volunteers.title}</h2>
+    <p><strong>{page.volunteers.subtitle}</strong></p>
+    <p>{page.volunteers.textBefore}<a class="accent" href={page.volunteers.link.href} target="_blank" rel="noopener">{page.volunteers.link.label}</a>{page.volunteers.textAfter}</p>
+    <p><strong>{page.volunteers.registrationLabel}</strong><span class="line">{page.volunteers.registration}</span></p>
+  </section>
+</div>

@@ -1,0 +1,133 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #fff; color: #333; font-family: Arial, Helvetica, sans-serif; font-size: 17px; line-height: 20px; }
+img { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+a.accent { color: #d68000; }
+a.accent:hover { color: #9c5b00; }
+h1, h2 { font-weight: 400; }
+strong { display: block; font-weight: 700; }
+.line { display: block; }
+.wrap { width: 90%; max-width: 1024px; margin: 0 auto; }
+
+/* Header */
+.header { background: #6b6b6b; color: #fff; }
+.header-row { display: flex; align-items: center; padding: 5px 0; }
+.header-side { flex: 1 1 0; }
+.logo { width: 107px; height: 99px; object-fit: contain; }
+.nav { display: flex; gap: 10px; margin-bottom: 7px; }
+.nav-link { display: block; padding: 10px 20px; line-height: 20px; }
+.nav-link.is-current { background: #fff; color: #d68000; }
+
+/* Buttons */
+.phone-row { display: flex; justify-content: center; }
+.button { display: block; min-width: 195px; padding: 17px 29px; background: #d68000; color: #fff; border-radius: 3px; font-size: 22px; line-height: 26px; text-align: center; }
+
+/* Home hero: stacked (photo, then title band) */
+.hero { background: #1c0f07; }
+.hero-image { width: 100%; height: 340px; object-fit: cover; object-position: 50% 35%; }
+.hero-band { display: flex; align-items: center; justify-content: center; padding: 16px 16px 10px; color: #fff; text-align: center; }
+.hero-band h1 { font-size: 48px; line-height: 58px; }
+
+/* Home body: section boxes match the source blocks; the space between them sits on the wrappers */
+.hero-phone { padding-bottom: 16px; }
+.intro { background: #f5f5f5; padding: 60px 0 50px; }
+.intro-box { border: 2px solid #d68000; padding: 52px 20px; }
+.intro-box h2 { font-size: 22px; line-height: 26px; }
+.card { background: #fff; padding: 20px; }
+.card h2, .volunteers h2 { font-size: 22px; line-height: 26px; }
+.card p, .volunteers p { margin-top: 20px; }
+.cards { display: flex; justify-content: space-between; align-items: stretch; }
+.programme { width: 44.4%; padding-bottom: 24px; }
+.volunteers { padding: 89px 0 150px; }
+.volunteers-inner { padding: 20px 20px 22px; }
+
+/* Contact */
+.banner { background: #d68000; color: #fff; text-align: center; padding: 47px 16px 45px; }
+.banner h1 { font-size: 48px; line-height: 58px; }
+.contact { background: #f5f5f5; padding: 39px 0 35px; margin-bottom: 284px; }
+.contact-columns { display: flex; justify-content: space-between; align-items: flex-start; margin-top: 61px; }
+.committee, .enquiry-col { width: 44.4%; }
+.committee { padding-bottom: 200px; }
+.enquiry { padding-top: 29px; }
+label { display: block; line-height: 20px; margin-bottom: 11px; }
+input, textarea { display: block; width: 100%; background: #f5f5f5; border: 1px solid #ccc; border-radius: 0; color: #333; font: inherit; padding: 5px 8px; margin-bottom: 19px; }
+input { height: 33px; }
+textarea { height: 148px; resize: vertical; margin-bottom: 10px; }
+.submit-row { display: flex; justify-content: center; }
+button { display: block; min-width: 80px; padding: 10px 20px; background: #d68000; color: #fff; border: 0; border-radius: 5px; font: inherit; line-height: 20px; cursor: pointer; }
+
+/* Footer */
+.footer { background: #333; color: #fff; text-align: center; }
+.footer-inner { padding: 31px 0 39px; }
+.footer-logo { width: 70px; height: 65px; object-fit: contain; margin: 0 auto 7px; }
+.footer hr { border: 0; height: 2px; background: #ccc; margin: 30px 0 28px; }
+
+@media (max-width: 1024px) {
+  .logo { width: 104px; height: 90px; }
+  .nav { margin-bottom: 9px; }
+  .hero-image { height: 260px; object-position: 50% 30%; }
+  .hero-band { padding: 15px 16px; }
+  .hero-band h1 { font-size: 34px; line-height: 42px; }
+  .hero-phone { background: #f5f5f5; padding: 35px 0 0; }
+  .intro { padding: 35px 0 53px; }
+  .intro-box { padding: 52px 16px; }
+  .cards { display: block; }
+  .programme { width: 100%; padding-bottom: 26px; }
+  .programme + .programme { margin-top: 126px; padding-bottom: 20px; }
+  .volunteers { padding-top: 92px; }
+  .volunteers-inner { padding-bottom: 20px; }
+  .banner { padding: 33px 16px 45px; }
+  .banner h1 { font-size: 34px; line-height: 42px; }
+  .contact { padding: 42px 0 61px; margin-bottom: 239px; }
+  .contact-columns { margin-top: 71px; }
+  .committee, .enquiry-col { width: 46.6%; }
+}
+
+@media (max-width: 820px) {
+  .logo { width: 90px; height: 81px; }
+  .nav { margin-bottom: 2px; }
+  .nav-link { padding: 10px; }
+  .button { font-size: 20px; }
+  .hero-image { height: 144px; object-position: 50% 55%; }
+  .hero-band { padding: 13px 10px; }
+  .hero-band h1 { font-size: 26px; line-height: 30px; }
+  .hero-phone { padding-top: 29px; }
+  .intro { padding: 29px 0 83px; }
+  .intro-box { padding: 50px 16px; }
+  .intro-box h2 { font-size: 20px; line-height: 24px; }
+  .programme { padding-bottom: 80px; }
+  .programme + .programme { margin-top: 77px; padding-bottom: 18px; }
+  .volunteers { padding: 77px 0 100px; }
+  .volunteers-inner { padding-bottom: 20px; }
+  .banner { padding: 35px 10px; }
+  .banner h1 { font-size: 26px; line-height: 30px; }
+  .contact { background: #fff; padding: 0; margin-bottom: 100px; }
+  .contact-phone { background: #f5f5f5; padding-top: 30px; }
+  .contact-columns { width: 100%; flex-direction: column-reverse; align-items: stretch; margin-top: 0; }
+  .enquiry-col { width: 100%; background: #f5f5f5; padding: 33px 0 68px; }
+  .enquiry { width: 90%; margin: 0 auto; }
+  .committee { width: 90%; margin: 0 auto; padding-bottom: 18px; }
+  .footer { font-size: 16px; line-height: 19px; }
+  .footer .wrap { width: 95%; }
+}
+
+@media (max-width: 600px) {
+  .header-row { width: 100%; }
+  .header-side { flex: 0 0 136px; padding-left: 10px; }
+  .header-balance { flex: 1 1 0; padding: 0; }
+  .logo { width: 69px; height: 67px; }
+  .nav { margin-bottom: 0; }
+  .hero-image { height: 148px; }
+  .hero-band h1 { font-size: 22px; line-height: 26px; }
+  .intro { padding-bottom: 66px; }
+  .intro-box { padding: 50px 16px 123px; }
+  .programme, .volunteers-inner { text-align: center; }
+  .programme { padding-bottom: 20px; }
+  .programme + .programme { margin-top: 161px; padding-bottom: 80px; }
+  .volunteers { padding-top: 123px; }
+  .volunteers-inner { padding: 20px 10px; }
+  .banner { padding: 27px 10px; }
+  .banner h1 { font-size: 22px; line-height: 26px; }
+  .enquiry-col { padding-top: 35px; }
+  .committee { padding-bottom: 63px; text-align: center; }
+}

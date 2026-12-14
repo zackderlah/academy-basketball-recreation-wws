@@ -1,0 +1,15 @@
+---
+const { site } = Astro.props;
+---
+<footer>
+  <section class="footer">
+    <div class="wrap footer-inner">
+      <img class="footer-logo" src={site.logo.src} alt={site.logo.alt} width="70" height="65" />
+      <p class="footer-contact">{site.footer.name}</p>
+      <p class="footer-contact"><a class="accent" href={site.phone.href}>{site.phone.label}</a></p>
+      <p class="footer-contact"><a href={site.footer.emailHref}>{site.footer.email}</a></p>
+      <hr />
+      <p class="credits">{site.footer.designedBy} <a class="accent" href={site.footer.designer.href} target="_blank" rel="noopener">{site.footer.designer.label}</a> {site.footer.poweredBy} <a class="accent" href={site.footer.platform.href} target="_blank" rel="noopener">{site.footer.platform.label}</a></p>
+    </div>
+  </section>
+</footer>

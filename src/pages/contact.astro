@@ -1,0 +1,10 @@
+---
+import cms from "../cms/content.json";
+import Layout from "../layouts/Layout.astro";
+import ContactPage from "../components/ContactPage.astro";
+
+const page = cms.pageContent["/contact"];
+---
+<Layout site={cms.site} page={page} path="/contact">
+  <ContactPage site={cms.site} page={page} />
+</Layout>

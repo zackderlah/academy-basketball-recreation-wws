@@ -1,0 +1,18 @@
+---
+const { site, path } = Astro.props;
+---
+<header>
+  <section class="header">
+    <div class="wrap header-row">
+      <div class="header-side">
+        <a href="/"><img class="logo" src={site.logo.src} alt={site.logo.alt} width="107" height="99" /></a>
+      </div>
+      <nav class="nav" aria-label="Main">
+        {site.nav.map((item) => (
+          <a class={item.href === path ? "nav-link is-current" : "nav-link"} href={item.href} aria-current={item.href === path ? "page" : undefined}>{item.label}</a>
+        ))}
+      </nav>
+      <div class="header-side header-balance"></div>
+    </div>
+  </section>
+</header>
